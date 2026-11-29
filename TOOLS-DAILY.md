@@ -7,14 +7,21 @@
 
 ## 2026-11-29
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [wangliaoqiongchen/FluidCloudRedirect](https://github.com/wangliaoqiongchen/FluidCloudRedirect) | Redirect fluid-cloud (Smart Decision Service) web cards to your chosen browser. LSPosed module built | ⭐6 |
+| [MarcosFx1323/Root-bypass-frida-detection](https://github.com/MarcosFx1323/Root-bypass-frida-detection) | Bypass universal de Root y Frida para Android. Hooks nativos y Java para ocultar apps root, bloquear | ⭐1 |
+| [FlyPhantomFly/android-renef-mcp](https://github.com/FlyPhantomFly/android-renef-mcp) | MCP server for Renef: Lua dynamic instrumentation for rooted Android ARM64. Renef is Frida-like alte | ⭐1 |
 ### 📰 行业动态
 
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
 - 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
-- Frida 16.5 发布，Gadget 模式稳定性提升
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
 ### 💡 今日 Tips
 
-> 人脸识别环节不要戴口罩帽子，光线要充足
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-11-28
 
