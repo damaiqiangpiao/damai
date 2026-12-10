@@ -1,6 +1,6 @@
 # 🎫 damai抢票 — 大麦/猫眼/票星球/纷玩岛/携程 全平台抢票技术社区202612
 
-> **大麦抢票 · 猫眼抢票 · 票星球抢票 · 纷玩岛抢票 · 演唱会抢票 · 余票监控 · 回流票 · Android逆向 · Frida Hook**
+> **大麦抢票 · 猫眼抢票 · 票星球抢票 · 纷玩岛抢票 · 演唱会抢票 · 余票监控 · 回流票 · Android逆向 · REA Frida Hook**
 
 [![QQ群](https://img.shields.io/badge/QQ1%E7%BE%A4-955767910-red?logo=tencentqq)](https://qm.qq.com/cgi-bin/qm/qr?k=sHz9_gjlbZB3juKuC5BS3RX-AEGLb7Qw&jump_from=webapi&authKey=tAkcB7P3ek4fFMvdqhFIB0lQRzq6bEgdvH7TF4qh3Vbkemj8+/7/FeIxVsqRpSPs)
 [![QQ2群](https://img.shields.io/badge/QQ2%E7%BE%A4-727641501-orange?logo=tencentqq)](https://qm.qq.com/cgi-bin/qm/qr?k=v7MLNsD5sV2t1kSdydGeHzw5G_-xunmv&jump_from=webapi&authKey=t+ve0T3qbRG3lxyJXcCLSi/ulyop8gxGBsFDlZiPVoefjhcIG83BV3xJdXWP/WYR)
