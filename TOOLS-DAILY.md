@@ -1,9 +1,28 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-11-29
+> 最后更新：2026-12-14
 
 ---
+
+## 2026-12-14
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [Ishanoshada/Frida-Toolkit](https://github.com/Ishanoshada/Frida-Toolkit) | 650+ Frida scripts + native anti-tamper bypasses for Android & iOS security research. Bypass SSL pin | ⭐30 |
+| [hehe15855/DSHGoXpandh](https://github.com/hehe15855/DSHGoXpandh) | 在别的 App 运行时改 Java 方法、抓加解密明文、注入网页 JS、解浏览器 Cookie。root（LSPosed）与免 root（NPatch / LSPatch + Shizuku）都能跑， | ⭐12 |
+| [zelect0r/zamrm](https://github.com/zelect0r/zamrm) | The companion app for the zamr - zelect0r's Android Modules Repository: manage your Android root mod | ⭐4 |
+| [DivitMittal/nix-android-extensions](https://github.com/DivitMittal/nix-android-extensions) | Typed nix-android extension modules and Python reconcilers (KOReader, keyboard, KernelSU, app prefs) | ⭐1 |
+### 📰 行业动态
+
+- Apktool 2.10 发布，支持 Android 15 APK 反编译
+- r0env 逆向环境更新至 v3.0，预装更多工具
+- jadx 1.5 发布，反编译速度提升40%
+### 💡 今日 Tips
+
+> Android 15 对无障碍服务限制更严，自动点击方案需适配
 
 ## 2026-11-29
 
