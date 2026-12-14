@@ -11,18 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [Ishanoshada/Frida-Toolkit](https://github.com/Ishanoshada/Frida-Toolkit) | 650+ Frida scripts + native anti-tamper bypasses for Android & iOS security research. Bypass SSL pin | ⭐30 |
-| [hehe15855/DSHGoXpandh](https://github.com/hehe15855/DSHGoXpandh) | 在别的 App 运行时改 Java 方法、抓加解密明文、注入网页 JS、解浏览器 Cookie。root（LSPosed）与免 root（NPatch / LSPatch + Shizuku）都能跑， | ⭐12 |
-| [zelect0r/zamrm](https://github.com/zelect0r/zamrm) | The companion app for the zamr - zelect0r's Android Modules Repository: manage your Android root mod | ⭐4 |
-| [DivitMittal/nix-android-extensions](https://github.com/DivitMittal/nix-android-extensions) | Typed nix-android extension modules and Python reconcilers (KOReader, keyboard, KernelSU, app prefs) | ⭐1 |
+| [corruptnova/Unbound-DNS-Module](https://github.com/corruptnova/Unbound-DNS-Module) | Unbound DNS for rooted Android: recursive resolving with DNSSEC, optional DNS-over-TLS, blocklists a | ⭐4 |
 ### 📰 行业动态
 
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
-- r0env 逆向环境更新至 v3.0，预装更多工具
-- jadx 1.5 发布，反编译速度提升40%
+- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
 ### 💡 今日 Tips
 
-> Android 15 对无障碍服务限制更严，自动点击方案需适配
+> 同一 WiFi 下多设备抢同一场次会被识别为群控
 
 ## 2026-11-29
 
