@@ -1,9 +1,29 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-14
+> 最后更新：2026-12-15
 
 ---
+
+## 2026-12-15
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [Jon2G/AA_keyboard_unlock](https://github.com/Jon2G/AA_keyboard_unlock) | LSPosed module that unlocks the Android Auto on-screen keyboard while driving by spoofing stopped/pa | ⭐19 |
+| [hehe15855/DSHGoXpandh](https://github.com/hehe15855/DSHGoXpandh) | 在别的 App 运行时改 Java 方法、抓加解密明文、注入网页 JS、解浏览器 Cookie。root（LSPosed）与免 root（NPatch / LSPatch + Shizuku）都能跑， | ⭐12 |
+| [blueokanna/OnePlus_Beast](https://github.com/blueokanna/OnePlus_Beast) | A non-intrusive Android root module for continuous Wi-Fi 6GHz enforcement, country code syncing, and | ⭐6 |
+| [GokturkA1/XHermes](https://github.com/GokturkA1/XHermes) | A code injection XPosed Module for React Native's Hermes JavaScript engine. | ⭐2 |
+| [SunW1011/tcp-optimizer-pro](https://github.com/SunW1011/tcp-optimizer-pro) | TCP Optimizer Pro - KernelSU Module Releases & OTA | ⭐2 |
+### 📰 行业动态
+
+- Apktool 2.10 发布，支持 Android 15 APK 反编译
+- 票星球上线预约抢票机制，提前锁定抢票资格
+- Shamiko v1.2 新增对部分银行/票务App的专项隐藏
+### 💡 今日 Tips
+
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-14
 
