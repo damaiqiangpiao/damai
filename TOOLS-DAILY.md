@@ -7,19 +7,14 @@
 
 ## 2026-12-15
 
-### 🆕 GitHub 新项目
-
-| 项目 | 说明 | Stars |
-|------|------|-------|
-| [KeiraOMG0/rhizome](https://github.com/KeiraOMG0/rhizome) | Rhizome: modular root framework (daemon, manager, modules) on top of KernelSU / Magisk / APatch | ⭐4 |
 ### 📰 行业动态
 
-- LSPosed 1.10 发布，Android 15 兼容性大幅改善
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
-- Charles 5.0 发布，新增 HTTP/3 抓包支持
+- Frida 16.5 发布，Gadget 模式稳定性提升
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+- 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
 ### 💡 今日 Tips
 
-> 同一 WiFi 下多设备抢同一场次会被识别为群控
+> 大麦的滑块验证会记录鼠标轨迹，匀速拖动反而像机器人
 
 ## 2026-12-14
 
