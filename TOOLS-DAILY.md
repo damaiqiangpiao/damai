@@ -1,9 +1,28 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-15
+> 最后更新：2026-12-16
 
 ---
+
+## 2026-12-16
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [thunderkex/revancex](https://github.com/thunderkex/revancex) | Modern, high-performance Rust patcher & orchestrator for ReVanced, Morphe. Magisk and KernelSU modul | ⭐402 |
+| [KadirJeager/PixelUnbound](https://github.com/KadirJeager/PixelUnbound) | Independent Xposed/LSPosed companion module for official PCS unlocking Pixel AI, Call Assist & Recor | ⭐1 |
+| [kabukabu-a11y/usb-dongle-no-autosuspend](https://github.com/kabukabu-a11y/usb-dongle-no-autosuspend) | KernelSU module to disable USB autosuspend for 2.4G remote dongles (fixes first keypress being dropp | ⭐1 |
+| [liuqi176/ksu-tproxy](https://github.com/liuqi176/ksu-tproxy) | KernelSU transparent proxy module (mihomo TPROXY/REDIRECT + WebUI) with COUI Android control app | ⭐1 |
+### 📰 行业动态
+
+- 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
+- 纷玩岛App新增回流票监控功能，余票提醒更及时
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+### 💡 今日 Tips
+
+> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
 
 ## 2026-12-15
 
