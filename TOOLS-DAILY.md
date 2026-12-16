@@ -7,14 +7,22 @@
 
 ## 2026-12-16
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [22cms/sing-for-android](https://github.com/22cms/sing-for-android) | An LSPosed module implementing real-time stem separation in Apple Music for Android.  inspired by Ap | ⭐43 |
+| [799953468/WearBrigde](https://github.com/799953468/WearBrigde) | Two-way DND & Sleep-mode sync between Galaxy Watch and any non-Samsung Android phone, plus Samsung H | ⭐9 |
+| [SunsetRNE/DSH-Chroot](https://github.com/SunsetRNE/DSH-Chroot) | DSH 的 Android root 模块：真 chroot，不是 proot。DSH on Android as a root module — real chroot, not proot. Au | ⭐3 |
+| [f0xs1x-src/mt6789-samsung-oc](https://github.com/f0xs1x-src/mt6789-samsung-oc) | CPU/GPU overclock With Adjustable cpu voltage KernelSU module for Samsung MT6789 (Helio G99): Galaxy | ⭐1 |
 ### 📰 行业动态
 
-- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
-- IDA Pro 9.0 新增 AI 辅助反编译功能
 - Shamiko v1.2 新增对部分银行/票务App的专项隐藏
+- Charles 5.0 发布，新增 HTTP/3 抓包支持
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
 ### 💡 今日 Tips
 
-> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
+> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
 
 ## 2026-12-15
 
