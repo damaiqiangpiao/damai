@@ -1,9 +1,27 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-16
+> 最后更新：2026-12-17
 
 ---
+
+## 2026-12-17
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [ByteJuno/HuaweiPods-ColorOS](https://github.com/ByteJuno/HuaweiPods-ColorOS) | LSPosed module bringing Huawei earphones & FreeClip controls into ColorOS system UI | 让华为耳机接入 ColorO | ⭐17 |
+| [Furkan-Tsc/Samsung-NotiHighlights-AI](https://github.com/Furkan-Tsc/Samsung-NotiHighlights-AI) | Support ALL languages for Samsung Summarize Notifications. LSPosed module for Samsung One UI 8.5: un | ⭐2 |
+| [Furkan-Tsc/LiveCaptionTranslate](https://github.com/Furkan-Tsc/LiveCaptionTranslate) | Real-time translation module for Google Live Caption (LSPosed / Vector) | ⭐1 |
+### 📰 行业动态
+
+- Shamiko v1.2 新增对部分银行/票务App的专项隐藏
+- 票星球上线预约抢票机制，提前锁定抢票资格
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+### 💡 今日 Tips
+
+> 协议抢票比模拟点击快10倍以上，但开发门槛也高10倍
 
 ## 2026-12-16
 
