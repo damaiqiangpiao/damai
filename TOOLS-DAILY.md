@@ -11,15 +11,17 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [twoone-3/AdGuardHomeForRoot](https://github.com/twoone-3/AdGuardHomeForRoot) | A module to easily execute AdGuardHome on Android | ⭐1656 |
+| [Lewewe/HyperMusicCover-Enhanced](https://github.com/Lewewe/HyperMusicCover-Enhanced) | An LSPosed module for HyperOS 4 only, with enhanced lock screen media, foldable and tablet support,  | ⭐57 |
+| [alei2020/BiliAdSkip](https://github.com/alei2020/BiliAdSkip) | B站 / 微信小程序跳广告拿奖励 — LSPosed 模块：跳过开屏、激励视频、试玩广告，跳过广告照样拿奖励 | ⭐9 |
+| [FaaRamadhann/Faa-PyVim](https://github.com/FaaRamadhann/Faa-PyVim) | PyVim - terminal-native modal text editor for Android, packaged as a Magisk/KernelSU/APatch module w | ⭐2 |
 ### 📰 行业动态
 
-- Magisk 27.0 正式支持 Android 15，Zygisk 重构
-- Shamiko v1.2 新增对部分银行/票务App的专项隐藏
-- r0env 逆向环境更新至 v3.0，预装更多工具
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- Frida 16.5 发布，Gadget 模式稳定性提升
+- Charles 5.0 发布，新增 HTTP/3 抓包支持
 ### 💡 今日 Tips
 
-> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
+> 协议抢票比模拟点击快10倍以上，但开发门槛也高10倍
 
 ## 2026-12-16
 
