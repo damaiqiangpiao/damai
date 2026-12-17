@@ -11,17 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [ByteJuno/HuaweiPods-ColorOS](https://github.com/ByteJuno/HuaweiPods-ColorOS) | LSPosed module bringing Huawei earphones & FreeClip controls into ColorOS system UI | 让华为耳机接入 ColorO | ⭐17 |
-| [Furkan-Tsc/Samsung-NotiHighlights-AI](https://github.com/Furkan-Tsc/Samsung-NotiHighlights-AI) | Support ALL languages for Samsung Summarize Notifications. LSPosed module for Samsung One UI 8.5: un | ⭐2 |
-| [Furkan-Tsc/LiveCaptionTranslate](https://github.com/Furkan-Tsc/LiveCaptionTranslate) | Real-time translation module for Google Live Caption (LSPosed / Vector) | ⭐1 |
+| [twoone-3/AdGuardHomeForRoot](https://github.com/twoone-3/AdGuardHomeForRoot) | A module to easily execute AdGuardHome on Android | ⭐1656 |
 ### 📰 行业动态
 
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
 - Shamiko v1.2 新增对部分银行/票务App的专项隐藏
-- 票星球上线预约抢票机制，提前锁定抢票资格
-- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+- r0env 逆向环境更新至 v3.0，预装更多工具
 ### 💡 今日 Tips
 
-> 协议抢票比模拟点击快10倍以上，但开发门槛也高10倍
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-16
 
