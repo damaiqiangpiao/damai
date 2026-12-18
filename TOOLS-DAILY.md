@@ -1,9 +1,29 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-17
+> 最后更新：2026-12-18
 
 ---
+
+## 2026-12-18
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [twoone-3/AdGuardHomeForRoot](https://github.com/twoone-3/AdGuardHomeForRoot) | A module to easily execute AdGuardHome on Android | ⭐1658 |
+| [thunderkex/revancex](https://github.com/thunderkex/revancex) | Modern, high-performance Rust patcher & orchestrator for ReVanced, Morphe. Magisk and KernelSU modul | ⭐403 |
+| [somilkhan/Eclipse-2](https://github.com/somilkhan/Eclipse-2) | Eclipse 2: privacy, downloads and feed tools for Instagram as an Xposed module (libxposed API 102; V | ⭐45 |
+| [xiaosan133/sanbuff](https://github.com/xiaosan133/sanbuff) | Android app virtualization & sandbox SDK + AI Agent: rootless multi-account, device/WebView fingerpr | ⭐25 |
+| [Jon2G/AA_keyboard_unlock](https://github.com/Jon2G/AA_keyboard_unlock) | LSPosed module that unlocks the Android Auto on-screen keyboard while driving by spoofing stopped/pa | ⭐19 |
+### 📰 行业动态
+
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+### 💡 今日 Tips
+
+> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
 
 ## 2026-12-17
 
