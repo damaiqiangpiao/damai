@@ -11,19 +11,18 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [twoone-3/AdGuardHomeForRoot](https://github.com/twoone-3/AdGuardHomeForRoot) | A module to easily execute AdGuardHome on Android | ⭐1658 |
-| [thunderkex/revancex](https://github.com/thunderkex/revancex) | Modern, high-performance Rust patcher & orchestrator for ReVanced, Morphe. Magisk and KernelSU modul | ⭐403 |
-| [somilkhan/Eclipse-2](https://github.com/somilkhan/Eclipse-2) | Eclipse 2: privacy, downloads and feed tools for Instagram as an Xposed module (libxposed API 102; V | ⭐45 |
-| [xiaosan133/sanbuff](https://github.com/xiaosan133/sanbuff) | Android app virtualization & sandbox SDK + AI Agent: rootless multi-account, device/WebView fingerpr | ⭐25 |
-| [Jon2G/AA_keyboard_unlock](https://github.com/Jon2G/AA_keyboard_unlock) | LSPosed module that unlocks the Android Auto on-screen keyboard while driving by spoofing stopped/pa | ⭐19 |
+| [ArchLinuxAddict/fgcam](https://github.com/ArchLinuxAddict/fgcam) | FG Cam: Xposed virtual camera module (Camera1/Camera2 preview & photo replacement) for Android 7+, b | ⭐7 |
+| [Cold577/Douyin-Sleepy-Glass](https://github.com/Cold577/Douyin-Sleepy-Glass) | Douyin LSPosed liquid glass module integrating Sleepy AGSL rendering | ⭐4 |
+| [raj601822-debug/ColorOS17HomeToolkit](https://github.com/raj601822-debug/ColorOS17HomeToolkit) | Xposed/LSPosed module for ColorOS 17 (OplusLauncher 17.5.5) third-party launchers: floating-window/s | ⭐3 |
+| [levirbl/acc-visual-control](https://github.com/levirbl/acc-visual-control) | Offline multi-language Visual WebUI / GUI module for VR25's Advanced Charging Controller (ACC) — lig | ⭐1 |
 ### 📰 行业动态
 
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
 - KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
-- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
-- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+- IDA Pro 9.0 新增 AI 辅助反编译功能
 ### 💡 今日 Tips
 
-> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
+> 纷玩岛的余票监控比大麦更灵敏，多平台同时挂
 
 ## 2026-12-17
 
