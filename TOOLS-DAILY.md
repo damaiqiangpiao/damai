@@ -11,18 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [ArchLinuxAddict/fgcam](https://github.com/ArchLinuxAddict/fgcam) | FG Cam: Xposed virtual camera module (Camera1/Camera2 preview & photo replacement) for Android 7+, b | ⭐7 |
-| [Cold577/Douyin-Sleepy-Glass](https://github.com/Cold577/Douyin-Sleepy-Glass) | Douyin LSPosed liquid glass module integrating Sleepy AGSL rendering | ⭐4 |
-| [raj601822-debug/ColorOS17HomeToolkit](https://github.com/raj601822-debug/ColorOS17HomeToolkit) | Xposed/LSPosed module for ColorOS 17 (OplusLauncher 17.5.5) third-party launchers: floating-window/s | ⭐3 |
-| [levirbl/acc-visual-control](https://github.com/levirbl/acc-visual-control) | Offline multi-language Visual WebUI / GUI module for VR25's Advanced Charging Controller (ACC) — lig | ⭐1 |
+| [AetherPX/HyperTorch](https://github.com/AetherPX/HyperTorch) | LSPosed module for the native Xiaomi HyperOS flashlight panel and brightness control. | ⭐1 |
 ### 📰 行业动态
 
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
-- IDA Pro 9.0 新增 AI 辅助反编译功能
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- r0env 逆向环境更新至 v3.0，预装更多工具
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
 ### 💡 今日 Tips
 
-> 纷玩岛的余票监控比大麦更灵敏，多平台同时挂
+> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
 
 ## 2026-12-17
 
