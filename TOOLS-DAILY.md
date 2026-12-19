@@ -11,19 +11,17 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [twoone-3/AdGuardHomeForRoot](https://github.com/twoone-3/AdGuardHomeForRoot) | A module to easily execute AdGuardHome on Android | ⭐1660 |
-| [xiaosan133/sanbuff](https://github.com/xiaosan133/sanbuff) | Android app virtualization & sandbox SDK + AI Agent: rootless multi-account, device/WebView fingerpr | ⭐27 |
-| [sfsakhawat999/ReelsBlock](https://github.com/sfsakhawat999/ReelsBlock) | Xposed module: block reels/short videos in popular social media app and chromium based browsers | ⭐2 |
-| [SunW1011/tcp-optimizer-pro](https://github.com/SunW1011/tcp-optimizer-pro) | TCP Optimizer Pro - KernelSU Module Releases & OTA | ⭐2 |
-| [fuuuuckuwhobanmyacc/MioBPF](https://github.com/fuuuuckuwhobanmyacc/MioBPF) | MioBPF — liuran001/mihomo smart+eBPF transparent proxy module for Magisk/KernelSU/APatch (arm64-v8a) | ⭐1 |
+| [yobreehs/yfimeF](https://github.com/yobreehs/yfimeF) | Femify — LSPosed module for Spotify (ReVancedXposed based) | ⭐7 |
+| [fruit0730/FixOw](https://github.com/fruit0730/FixOw) | LSPosed module for OPPO Watch: notification whitelist bypass, icon fallback, X2-style glass UI | ⭐1 |
+| [LeiGuangTianYi/doubao-ime-lsposed](https://github.com/LeiGuangTianYi/doubao-ime-lsposed) | LSPosed module for Doubao IME: customizable swipe-up symbol on 26 letters · 作者：雷光天翼 | ⭐1 |
 ### 📰 行业动态
 
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- jadx 1.5 发布，反编译速度提升40%
-- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- 纷玩岛App新增回流票监控功能，余票提醒更及时
+- 票星球上线预约抢票机制，提前锁定抢票资格
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
 ### 💡 今日 Tips
 
-> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
+> Root隐藏三件套：Magisk + Shamiko + HMA，缺一不可
 
 ## 2026-12-18
 
