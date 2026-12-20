@@ -1,9 +1,29 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-19
+> 最后更新：2026-12-20
 
 ---
+
+## 2026-12-20
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [thunderkex/revancex](https://github.com/thunderkex/revancex) | Modern, high-performance Rust patcher & orchestrator for ReVanced, Morphe. Magisk and KernelSU modul | ⭐403 |
+| [VAHua/BossAuto](https://github.com/VAHua/BossAuto) | BOSS Auto - BOSS Zhipin auto-apply Xposed/LSPosed/Zygisk module (Material 3) | ⭐15 |
+| [VAHua/ZhilianAuto](https://github.com/VAHua/ZhilianAuto) | Zhilian Auto - Zhaopin auto-apply Xposed/LSPosed/Zygisk module (Material 3) | ⭐4 |
+| [Victorious93/rootforge-os](https://github.com/Victorious93/rootforge-os) | Debian live distro + Termux rootfs toolkit for Magisk/KernelSU module and boot-image work. | ⭐4 |
+| [PrayNikita/Veil](https://github.com/PrayNikita/Veil) | An Xposed/LSPatch module that enhances Snapchat - works on rooted and non-rooted devices. | ⭐1 |
+### 📰 行业动态
+
+- jadx 1.5 发布，反编译速度提升40%
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- Wireshark 4.4 新增 QUIC 协议深度解析
+### 💡 今日 Tips
+
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-19
 
