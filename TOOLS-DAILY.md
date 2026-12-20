@@ -7,14 +7,19 @@
 
 ## 2026-12-20
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [svohoyzvozyvs/ChromePhoneExt](https://github.com/svohoyzvozyvs/ChromePhoneExt) | LSPosed (libxposed API 102) module that enables Android PC Chrome's extensions menu & tablet toolbar | ⭐2 |
 ### 📰 行业动态
 
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
 - MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
-- r0env 逆向环境更新至 v3.0，预装更多工具
 ### 💡 今日 Tips
 
-> 同一 WiFi 下多设备抢同一场次会被识别为群控
+> 同一设备频繁切换账号会触发风控，建议一机一号
 
 ## 2026-12-19
 
