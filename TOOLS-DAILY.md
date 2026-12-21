@@ -11,18 +11,17 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [evyrx/HFW](https://github.com/evyrx/HFW) | LSPosed/Vector module to rename apps, change icons, and hide apps and notifications per profile | ⭐32 |
-| [SunW1011/tcp-optimizer-pro](https://github.com/SunW1011/tcp-optimizer-pro) | TCP Optimizer Pro - KernelSU Module Releases & OTA | ⭐2 |
-| [suhyou2580/run-tool](https://github.com/suhyou2580/run-tool) | Bypass the Alipay mini program fitness-permission gate: LSPosed module + reverse-engineering notes ( | ⭐1 |
-| [uamind/HideSU](https://github.com/uamind/HideSU) | KernelSU/Magisk 模块：一键接管 root 隐藏全栈——SUSFS 路径遮蔽 + 挂载隔离 + 属性清洗 + 应用可见性 + 完整性伪装，自带依赖自动投递（sha256 固定校验）、62 | ⭐1 |
+| [the-marox/HyperDesktopUnlock](https://github.com/the-marox/HyperDesktopUnlock) | LSPosed module that unlocks Android 17's desktop mode on an external monitor for Xiaomi HyperOS 4: a | ⭐38 |
+| [EomukP/AHALLE](https://github.com/EomukP/AHALLE) | Enable aptX HD, Adaptive, LL & Lossless on Samsung Galaxy — KernelSU module with on-device patching | ⭐2 |
+| [Yadav-Aayansh/AppMask](https://github.com/Yadav-Aayansh/AppMask) | LSPosed/Vector privacy module for rooted Android. Per-app Contact Scopes, fake GPS, spoof Android ID | ⭐1 |
 ### 📰 行业动态
 
+- r0env 逆向环境更新至 v3.0，预装更多工具
+- IDA Pro 9.0 新增 AI 辅助反编译功能
 - KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- Frida 16.5 发布，Gadget 模式稳定性提升
 ### 💡 今日 Tips
 
-> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
+> 协议抢票比模拟点击快10倍以上，但开发门槛也高10倍
 
 ## 2026-12-20
 
