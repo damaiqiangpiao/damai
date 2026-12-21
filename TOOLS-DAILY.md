@@ -14,6 +14,10 @@
 | [HackwoodL/insta-focus](https://github.com/HackwoodL/insta-focus) | InstaFocus - LSPosed module that shields passive Instagram Home, Reels, and Explore feeds while keep | ⭐1 |
 | [HackwoodL/tiktok-focus](https://github.com/HackwoodL/tiktok-focus) | TikTokFocus - LSPosed module that shields passive TikTok home feeds with a pure-black AMOLED overlay | ⭐1 |
 | [tongduychuong/yt_patch_nonroot_root](https://github.com/tongduychuong/yt_patch_nonroot_root) | Một quy trình tự động hóa mạnh mẽ dựa trên **GitHub Actions** giúp tự động kiểm tra, tải ứng dụng và | ⭐1 |
+| [lselisi/CXpowerX](https://github.com/lselisi/CXpowerX) | 学习通 LSPosed 模块发布仓库，含 APK、校验值与使用说明 | ⭐30 |
+| [0xPyAI/android-ssl-unpinning](https://github.com/0xPyAI/android-ssl-unpinning) | Frida 脚本：Android SSL/TLS 证书固定、Root、模拟器与反调试检测绕过（授权安全研究用） | ⭐3 |
+| [pjcampbe11/re-toolkit](https://github.com/pjcampbe11/re-toolkit) | 逆向工具集：eBPF 无代理抓 TLS 明文、追踪请求到生成代码、反编译与补丁 diff | ⭐2 |
+| [guvencan/android-tamper-lab](https://github.com/guvencan/android-tamper-lab) | Android 实验室 App，用于研究 Frida / 调试器 / 重签名等 hook 与篡改检测 | ⭐0 |
 ### 📰 行业动态
 
 - Apktool 2.10 发布，支持 Android 15 APK 反编译
