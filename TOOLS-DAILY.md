@@ -11,21 +11,18 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [HackwoodL/insta-focus](https://github.com/HackwoodL/insta-focus) | InstaFocus - LSPosed module that shields passive Instagram Home, Reels, and Explore feeds while keep | ⭐1 |
-| [HackwoodL/tiktok-focus](https://github.com/HackwoodL/tiktok-focus) | TikTokFocus - LSPosed module that shields passive TikTok home feeds with a pure-black AMOLED overlay | ⭐1 |
-| [tongduychuong/yt_patch_nonroot_root](https://github.com/tongduychuong/yt_patch_nonroot_root) | Một quy trình tự động hóa mạnh mẽ dựa trên **GitHub Actions** giúp tự động kiểm tra, tải ứng dụng và | ⭐1 |
-| [lselisi/CXpowerX](https://github.com/lselisi/CXpowerX) | 学习通 LSPosed 模块发布仓库，含 APK、校验值与使用说明 | ⭐30 |
-| [0xPyAI/android-ssl-unpinning](https://github.com/0xPyAI/android-ssl-unpinning) | Frida 脚本：Android SSL/TLS 证书固定、Root、模拟器与反调试检测绕过（授权安全研究用） | ⭐3 |
-| [pjcampbe11/re-toolkit](https://github.com/pjcampbe11/re-toolkit) | 逆向工具集：eBPF 无代理抓 TLS 明文、追踪请求到生成代码、反编译与补丁 diff | ⭐2 |
-| [guvencan/android-tamper-lab](https://github.com/guvencan/android-tamper-lab) | Android 实验室 App，用于研究 Frida / 调试器 / 重签名等 hook 与篡改检测 | ⭐0 |
+| [evyrx/HFW](https://github.com/evyrx/HFW) | LSPosed/Vector module to rename apps, change icons, and hide apps and notifications per profile | ⭐32 |
+| [SunW1011/tcp-optimizer-pro](https://github.com/SunW1011/tcp-optimizer-pro) | TCP Optimizer Pro - KernelSU Module Releases & OTA | ⭐2 |
+| [suhyou2580/run-tool](https://github.com/suhyou2580/run-tool) | Bypass the Alipay mini program fitness-permission gate: LSPosed module + reverse-engineering notes ( | ⭐1 |
+| [uamind/HideSU](https://github.com/uamind/HideSU) | KernelSU/Magisk 模块：一键接管 root 隐藏全栈——SUSFS 路径遮蔽 + 挂载隔离 + 属性清洗 + 应用可见性 + 完整性伪装，自带依赖自动投递（sha256 固定校验）、62 | ⭐1 |
 ### 📰 行业动态
 
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
 - MT管理器 3.0 支持 Android 15，新增DEX对比功能
+- Frida 16.5 发布，Gadget 模式稳定性提升
 ### 💡 今日 Tips
 
-> 同一 WiFi 下多设备抢同一场次会被识别为群控
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-20
 
