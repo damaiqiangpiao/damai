@@ -1,9 +1,27 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-20
+> 最后更新：2026-12-21
 
 ---
+
+## 2026-12-21
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [HackwoodL/insta-focus](https://github.com/HackwoodL/insta-focus) | InstaFocus - LSPosed module that shields passive Instagram Home, Reels, and Explore feeds while keep | ⭐1 |
+| [HackwoodL/tiktok-focus](https://github.com/HackwoodL/tiktok-focus) | TikTokFocus - LSPosed module that shields passive TikTok home feeds with a pure-black AMOLED overlay | ⭐1 |
+| [tongduychuong/yt_patch_nonroot_root](https://github.com/tongduychuong/yt_patch_nonroot_root) | Một quy trình tự động hóa mạnh mẽ dựa trên **GitHub Actions** giúp tự động kiểm tra, tải ứng dụng và | ⭐1 |
+### 📰 行业动态
+
+- Apktool 2.10 发布，支持 Android 15 APK 反编译
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+### 💡 今日 Tips
+
+> 同一 WiFi 下多设备抢同一场次会被识别为群控
 
 ## 2026-12-20
 
