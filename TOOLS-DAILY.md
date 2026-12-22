@@ -7,16 +7,11 @@
 
 ## 2026-12-22
 
-### 🆕 GitHub 新项目
-
-| 项目 | 说明 | Stars |
-|------|------|-------|
-| [lq666-bit/FuckAd](https://github.com/lq666-bit/FuckAd) | Merged LSPosed/Xposed ad-block & minimalist UI module for Ctrip, Xiaomi Market, and CloudSee with pe | ⭐1 |
 ### 📰 行业动态
 
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
-- 纷玩岛App新增回流票监控功能，余票提醒更及时
-- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+- r0env 逆向环境更新至 v3.0，预装更多工具
+- Wireshark 4.4 新增 QUIC 协议深度解析
 ### 💡 今日 Tips
 
 > 周末和节假日风控更严，工作日下午抢票成功率更高
