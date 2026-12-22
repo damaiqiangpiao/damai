@@ -11,18 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [evyrx/HFW](https://github.com/evyrx/HFW) | LSPosed/Vector module to rename apps, change icons, and hide apps and notifications per profile | ⭐35 |
-| [fastchairmanslicer/lsposed-xposed-framework](https://github.com/fastchairmanslicer/lsposed-xposed-framework) | LSPosed Xposed Framework is a Zygisk-based Android hooking framework that modifies system and app be | ⭐11 |
-| [zllsyyds/ksu-adb-control](https://github.com/zllsyyds/ksu-adb-control) | KernelSU 模块：USB 调试自动开关（插线开启/拔线关闭）、应用前台自动关闭 ADB、开机卸载 inte 反作弊内核模块；WebUI 实时配置、热安装即生效；已加入多品牌与平板兼容回退。当前正 | ⭐2 |
-| [uamind/HideSU](https://github.com/uamind/HideSU) | KernelSU/Magisk 模块：一键接管 root 隐藏全栈——SUSFS 路径遮蔽 + 挂载隔离 + 属性清洗 + 应用可见性 + 完整性伪装，自带依赖自动投递（sha256 固定校验）、62 | ⭐1 |
+| [lq666-bit/FuckAd](https://github.com/lq666-bit/FuckAd) | Merged LSPosed/Xposed ad-block & minimalist UI module for Ctrip, Xiaomi Market, and CloudSee with pe | ⭐1 |
 ### 📰 行业动态
 
-- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
-- 纷玩岛App新增回流票监控功能，余票提醒更及时
 - GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- 纷玩岛App新增回流票监控功能，余票提醒更及时
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
 ### 💡 今日 Tips
 
-> 大麦抢票黄金窗口：开票后30秒内，超时基本没戏
+> 周末和节假日风控更严，工作日下午抢票成功率更高
 
 ## 2026-12-21
 
