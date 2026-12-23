@@ -7,14 +7,20 @@
 
 ## 2026-12-23
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [evyrx/HFW](https://github.com/evyrx/HFW) | LSPosed/Vector module to rename apps, change icons, and hide apps and notifications per profile | ⭐35 |
+| [uamind/HideSU](https://github.com/uamind/HideSU) | KernelSU/Magisk 模块：一键接管 root 隐藏全栈——SUSFS 路径遮蔽 + 挂载隔离 + 属性清洗 + 应用可见性 + 完整性伪装，自带依赖自动投递（sha256 固定校验）、62 | ⭐1 |
 ### 📰 行业动态
 
-- 票星球上线预约抢票机制，提前锁定抢票资格
-- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
 ### 💡 今日 Tips
 
-> 周末和节假日风控更严，工作日下午抢票成功率更高
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-22
 
