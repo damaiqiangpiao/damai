@@ -7,23 +7,14 @@
 
 ## 2026-12-23
 
-### 🆕 GitHub 新项目
-
-| 项目 | 说明 | Stars |
-|------|------|-------|
-| [KernelSU-Next/KernelSU-Next-Modules-Repo](https://github.com/KernelSU-Next/KernelSU-Next-Modules-Repo) |  | ⭐52 |
-| [frooky-org/frooky](https://github.com/frooky-org/frooky) | Frida-powered hook runner based on JSON hook files. | ⭐21 |
-| [PrayNikita/Veil](https://github.com/PrayNikita/Veil) | An Xposed/LSPatch module that enhances Snapchat - works on rooted and non-rooted devices. | ⭐6 |
-| [ByteJuno/ColorOS-MiHomeBridge](https://github.com/ByteJuno/ColorOS-MiHomeBridge) | LSPosed module bridging Mi Home devices into ColorOS 17 Control Center & Device Space | 将米家设备接入 Colo | ⭐5 |
-| [gloriagem91081-arch/hidevpn-entry](https://github.com/gloriagem91081-arch/hidevpn-entry) | LSPosed module: HideVpnEntry | ⭐1 |
 ### 📰 行业动态
 
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- Charles 5.0 发布，新增 HTTP/3 抓包支持
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
+- 票星球上线预约抢票机制，提前锁定抢票资格
+- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
 ### 💡 今日 Tips
 
-> 回流票一般是被锁单后释放的，15分钟一轮，盯紧时间点
+> 周末和节假日风控更严，工作日下午抢票成功率更高
 
 ## 2026-12-22
 
