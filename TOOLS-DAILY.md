@@ -11,16 +11,16 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [linkert564/vxp-mre-emulator](https://github.com/linkert564/vxp-mre-emulator) | VXP MRE Emulator is a lightweight runtime simulator that runs MediaTek MRE (.vxp) feature-phone apps | ⭐14 |
-| [GXGLoveYoimiya/GboardTweaks](https://github.com/GXGLoveYoimiya/GboardTweaks) | Gboard 拼音、日文、剪贴板、主题增强 · Gboard の拼音・日本語・クリップボード・テーマ改善 · LSPosed module: tweaks for Gboard (Pinyin, Ja | ⭐1 |
+| [chisewaguri/ksu-tailscale](https://github.com/chisewaguri/ksu-tailscale) | Tailscale root module for Android (KernelSU, APatch, Magisk) | ⭐5 |
+| [PlumeIS/Pilipili](https://github.com/PlumeIS/Pilipili) | LSPosed module for Bilibili International 3.20.4 with playback fixes and comment filters. | ⭐1 |
 ### 📰 行业动态
 
-- Magisk 27.0 正式支持 Android 15，Zygisk 重构
-- jadx 1.5 发布，反编译速度提升40%
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
 ### 💡 今日 Tips
 
-> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
+> 同一 WiFi 下多设备抢同一场次会被识别为群控
 
 ## 2026-12-23
 
