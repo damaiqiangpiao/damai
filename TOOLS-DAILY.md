@@ -1,9 +1,26 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-23
+> 最后更新：2026-12-24
 
 ---
+
+## 2026-12-24
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [linkert564/vxp-mre-emulator](https://github.com/linkert564/vxp-mre-emulator) | VXP MRE Emulator is a lightweight runtime simulator that runs MediaTek MRE (.vxp) feature-phone apps | ⭐14 |
+| [GXGLoveYoimiya/GboardTweaks](https://github.com/GXGLoveYoimiya/GboardTweaks) | Gboard 拼音、日文、剪贴板、主题增强 · Gboard の拼音・日本語・クリップボード・テーマ改善 · LSPosed module: tweaks for Gboard (Pinyin, Ja | ⭐1 |
+### 📰 行业动态
+
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+- jadx 1.5 发布，反编译速度提升40%
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+### 💡 今日 Tips
+
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-23
 
