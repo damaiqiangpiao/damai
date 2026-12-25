@@ -1,9 +1,29 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-24
+> 最后更新：2026-12-25
 
 ---
+
+## 2026-12-25
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [somilkhan/Eclipse-2](https://github.com/somilkhan/Eclipse-2) | Eclipse 2: privacy, downloads and feed tools for Instagram as an Xposed module (libxposed API 102; V | ⭐57 |
+| [Ishanoshada/Frida-Toolkit](https://github.com/Ishanoshada/Frida-Toolkit) | 729 Frida scripts + native anti-tamper bypasses for Android, iOS, macOS & Windows security research. | ⭐30 |
+| [linkert564/vxp-mre-emulator](https://github.com/linkert564/vxp-mre-emulator) | VXP MRE Emulator is a lightweight runtime simulator that runs MediaTek MRE (.vxp) feature-phone apps | ⭐26 |
+| [frooky-org/frooky](https://github.com/frooky-org/frooky) | Frida-powered hook runner based on JSON hook files. | ⭐21 |
+| [DivitMittal/nix-android-extensions](https://github.com/DivitMittal/nix-android-extensions) | Typed nix-android extension modules and Python reconcilers (KOReader, keyboard, KernelSU, app prefs) | ⭐4 |
+### 📰 行业动态
+
+- Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
+- r0env 逆向环境更新至 v3.0，预装更多工具
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+### 💡 今日 Tips
+
+> 大麦的滑块验证会记录鼠标轨迹，匀速拖动反而像机器人
 
 ## 2026-12-24
 
