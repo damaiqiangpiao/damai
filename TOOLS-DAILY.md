@@ -11,16 +11,18 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [quydang04/SCR01-Modules](https://github.com/quydang04/SCR01-Modules) | Systemless KernelSU-Next modules for Samsung Galaxy 5G Mobile Wi-Fi SCR01 (SM-H412J, SCR01KDU1AVK2) | ⭐1 |
-| [meehua/SwapLoom](https://github.com/meehua/SwapLoom) | An Android root module (kernel 4.x–6.x) that brings ZRAM and Swap into one clear, safe console, supp | ⭐1 |
+| [linkert564/vxp-mre-emulator](https://github.com/linkert564/vxp-mre-emulator) | VXP MRE Emulator is a lightweight runtime simulator that runs MediaTek MRE (.vxp) feature-phone apps | ⭐26 |
+| [YooShare/magpie-module](https://github.com/YooShare/magpie-module) | Magpie Android ARM64 module releases for KernelSU, Magisk and APatch | ⭐2 |
+| [fazzyyth-oss/LibPasteClient](https://github.com/fazzyyth-oss/LibPasteClient) | Open-source Gorilla Tag mod for Android / Meta Quest powered by Frida and IL2CPP runtime hooking. | ⭐1 |
+| [maloy20071008-cmd/vivo-ota-blocker](https://github.com/maloy20071008-cmd/vivo-ota-blocker) | vivo/iQOO OTA Blocker & device-fix module for KernelSU/Magisk: auto version lifting for Funtouch/Ori | ⭐1 |
 ### 📰 行业动态
 
-- Magisk 27.0 正式支持 Android 15，Zygisk 重构
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+- Shamiko v1.2 新增对部分银行/票务App的专项隐藏
+- LSPosed 1.10 发布，Android 15 兼容性大幅改善
+- 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
 ### 💡 今日 Tips
 
-> 大麦抢票黄金窗口：开票后30秒内，超时基本没戏
+> Android 15 对无障碍服务限制更严，自动点击方案需适配
 
 ## 2026-12-24
 
