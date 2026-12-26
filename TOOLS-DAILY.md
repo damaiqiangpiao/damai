@@ -1,9 +1,26 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-25
+> 最后更新：2026-12-26
 
 ---
+
+## 2026-12-26
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [HaperWu/BSBForPiliPlus](https://github.com/HaperWu/BSBForPiliPlus) | Xposed / LSPosed module: BilibiliSponsorBlock skipping for PiliPlus (Flutter) on Android | ⭐4 |
+| [q444222/Glyphbar](https://github.com/q444222/Glyphbar) | Customize your Samsung One UI status bar with alternative Wi-Fi, signal, 4G/5G, LTE, system and batt | ⭐1 |
+### 📰 行业动态
+
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
+- Charles 5.0 发布，新增 HTTP/3 抓包支持
+### 💡 今日 Tips
+
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-25
 
