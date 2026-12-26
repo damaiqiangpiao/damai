@@ -7,21 +7,14 @@
 
 ## 2026-12-26
 
-### 🆕 GitHub 新项目
-
-| 项目 | 说明 | Stars |
-|------|------|-------|
-| [Tarnished-Af/FlagshipLite-A36](https://github.com/Tarnished-Af/FlagshipLite-A36) | KernelSU module that ports flagship features to the Galaxy A36 5G (SM-A366E). No Samsung files inclu | ⭐4 |
-| [sungwon1002/NetflixNoAds](https://github.com/sungwon1002/NetflixNoAds) | LSPosed module that removes mid-roll and pause ads from the Netflix Android app | ⭐1 |
-| [EggFine/XGO](https://github.com/EggFine/XGO) | XGO is an LSPosed module for customizing X (Twitter) on Android. You can currently change the bottom | ⭐1 |
 ### 📰 行业动态
 
-- 纷玩岛App新增回流票监控功能，余票提醒更及时
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
-- Wireshark 4.4 新增 QUIC 协议深度解析
+- Frida 16.5 发布，Gadget 模式稳定性提升
+- Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
+- 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
 ### 💡 今日 Tips
 
-> 同一 WiFi 下多设备抢同一场次会被识别为群控
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-25
 
