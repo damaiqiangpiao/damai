@@ -1,9 +1,28 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-26
+> 最后更新：2026-12-27
 
 ---
+
+## 2026-12-27
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [geka-instinct/scgkeg](https://github.com/geka-instinct/scgkeg) | KernelSU module: hotspot bandwidth control with per-device limits, upload policing and verified tc s | ⭐2 |
+| [ngohtrongtin/color-patch](https://github.com/ngohtrongtin/color-patch) | CC_HOS1_ColorPatch LSPosed module | ⭐1 |
+| [evil-raider/AdGuardSplitProxy](https://github.com/evil-raider/AdGuardSplitProxy) | LSPosed module for AdGuard for Android: split Wi-Fi (whitelist) & Mobile (blacklist) outbound proxy  | ⭐1 |
+| [maloy20071008-cmd/i2404-charge-boost](https://github.com/maloy20071008-cmd/i2404-charge-boost) | Battery-first 8000mA VFCS charge boost for iQOO Z10x (I2404 / MT6878 / OriginOS 6): KernelSU / APatc | ⭐1 |
+### 📰 行业动态
+
+- Charles 5.0 发布，新增 HTTP/3 抓包支持
+- 纷玩岛App新增回流票监控功能，余票提醒更及时
+- Apktool 2.10 发布，支持 Android 15 APK 反编译
+### 💡 今日 Tips
+
+> 抓包时记得先把证书装到系统区，用户区证书大麦不认
 
 ## 2026-12-26
 
