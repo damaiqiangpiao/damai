@@ -11,16 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [KernelSU-Next/KernelSU-Next-Modules-Repo](https://github.com/KernelSU-Next/KernelSU-Next-Modules-Repo) |  | ⭐52 |
-| [huyzxr/OriginGenie-OS6](https://github.com/huyzxr/OriginGenie-OS6) | OriginOS 7 Genie app open/close animation ported to OriginOS 5 & 6 (universal OS 5/6/7 LSPosed modul | ⭐1 |
+| [yuweuss/Oplus-Assistant-Hook-ColorOS15](https://github.com/yuweuss/Oplus-Assistant-Hook-ColorOS15) | ColorOS 15 LSPosed module adaptation for invoking Google Gemini (power button long-press & lockscree | ⭐1 |
 ### 📰 行业动态
 
-- Charles 5.0 发布，新增 HTTP/3 抓包支持
 - LSPosed 1.10 发布，Android 15 兼容性大幅改善
-- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+- Charles 5.0 发布，新增 HTTP/3 抓包支持
 ### 💡 今日 Tips
 
-> Frida 建议用 Gadget 模式而非 attach，更隐蔽
+> 大麦抢票黄金窗口：开票后30秒内，超时基本没戏
 
 ## 2026-12-26
 
