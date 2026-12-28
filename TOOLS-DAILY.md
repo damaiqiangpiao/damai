@@ -7,6 +7,15 @@
 
 ## 2026-12-28
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client, works with Claude Code / Codex / Cursor（协议逆向/抢票脚本的得力助手） | ⭐13966 |
+| [taisuii/reverse-engineering-cases](https://github.com/taisuii/reverse-engineering-cases) | 逆向分析案例合集（Web / Android / iOS）：文章、可复现代码与样本 | ⭐72 |
+| [BLD933/fridaHooker](https://github.com/BLD933/fridaHooker) | Android ARM64 隐式动态插桩：基于硬件断点（perf events）的 stealth hook，规避传统 ptrace/Frida 检测 | ⭐0 |
+| [ndtn3010/frida-mobile-triage](https://github.com/ndtn3010/frida-mobile-triage) | Frida 脚本集：Android 防御性分诊，含反调试/反 hook 观察、JNI 追踪、inline-hook 检测 | ⭐0 |
+| [FlyPhantomFly/Talsec_RASP_RE_Practice](https://github.com/FlyPhantomFly/Talsec_RASP_RE_Practice) | Talsec freeRASP 演示 APK，用于 RASP 测试与逆向实战练习 | ⭐2 |
 ### 📰 行业动态
 
 - Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
