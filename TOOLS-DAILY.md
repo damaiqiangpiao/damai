@@ -11,19 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client, works with Claude Code / Codex / Cursor（协议逆向/抢票脚本的得力助手） | ⭐13966 |
-| [taisuii/reverse-engineering-cases](https://github.com/taisuii/reverse-engineering-cases) | 逆向分析案例合集（Web / Android / iOS）：文章、可复现代码与样本 | ⭐72 |
-| [BLD933/fridaHooker](https://github.com/BLD933/fridaHooker) | Android ARM64 隐式动态插桩：基于硬件断点（perf events）的 stealth hook，规避传统 ptrace/Frida 检测 | ⭐0 |
-| [ndtn3010/frida-mobile-triage](https://github.com/ndtn3010/frida-mobile-triage) | Frida 脚本集：Android 防御性分诊，含反调试/反 hook 观察、JNI 追踪、inline-hook 检测 | ⭐0 |
-| [FlyPhantomFly/Talsec_RASP_RE_Practice](https://github.com/FlyPhantomFly/Talsec_RASP_RE_Practice) | Talsec freeRASP 演示 APK，用于 RASP 测试与逆向实战练习 | ⭐2 |
+| [kuwuaa/tg-background-video](https://github.com/kuwuaa/tg-background-video) | LSPosed/Xposed module that restores background & screen-off video playback for Telegram Android 13.2 | ⭐1 |
 ### 📰 行业动态
 
-- Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
-- 纷玩岛App新增回流票监控功能，余票提醒更及时
+- Magisk 27.0 正式支持 Android 15，Zygisk 重构
+- Wireshark 4.4 新增 QUIC 协议深度解析
+- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
 ### 💡 今日 Tips
 
-> 同一 WiFi 下多设备抢同一场次会被识别为群控
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-27
 
