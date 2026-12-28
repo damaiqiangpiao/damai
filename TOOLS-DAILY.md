@@ -11,15 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [kuwuaa/tg-background-video](https://github.com/kuwuaa/tg-background-video) | LSPosed/Xposed module that restores background & screen-off video playback for Telegram Android 13.2 | ⭐1 |
+| [xioFelix/Magisk-Tailscale-XIO](https://github.com/xioFelix/Magisk-Tailscale-XIO) | Tailscale for rooted Android as a Magisk / KernelSU / APatch module — userspace mode, WebUI, auto-tr | ⭐71 |
 ### 📰 行业动态
 
 - Magisk 27.0 正式支持 Android 15，Zygisk 重构
-- Wireshark 4.4 新增 QUIC 协议深度解析
-- 大麦App新版增加 ptrace 检测，传统 Frida attach 可能被识别
+- KernelSU 生态持续壮大，越来越多模块从 Magisk 迁移
+- 纷玩岛App新增回流票监控功能，余票提醒更及时
 ### 💡 今日 Tips
 
-> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-27
 
