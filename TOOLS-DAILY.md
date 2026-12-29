@@ -11,15 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [Doctor1911/OriginHooks](https://github.com/Doctor1911/OriginHooks) | OriginHooks — All-in-one LSPosed module & system tweak hub for Vivo / iQOO OriginOS 5, 6 & 7. | ⭐26 |
+| [quydang04/SCR01-Modules](https://github.com/quydang04/SCR01-Modules) | Systemless KernelSU-Next modules for Samsung Galaxy 5G Mobile Wi-Fi SCR01 (SM-H412J, SCR01KDU1AVK2) | ⭐2 |
 ### 📰 行业动态
 
-- 票星球上线预约抢票机制，提前锁定抢票资格
-- Apktool 2.10 发布，支持 Android 15 APK 反编译
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+- LSPosed 1.10 发布，Android 15 兼容性大幅改善
+- 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
 ### 💡 今日 Tips
 
-> 抓包时记得先把证书装到系统区，用户区证书大麦不认
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-28
 
