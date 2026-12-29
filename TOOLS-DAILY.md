@@ -1,9 +1,25 @@
 # 🛠 行业工具 & 产品动态
 
 > 随手记录，不定时更新。看到什么有意思的就丢进来。
-> 最后更新：2026-12-28
+> 最后更新：2026-12-29
 
 ---
+
+## 2026-12-29
+
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [Doctor1911/OriginHooks](https://github.com/Doctor1911/OriginHooks) | OriginHooks — All-in-one LSPosed module & system tweak hub for Vivo / iQOO OriginOS 5, 6 & 7. | ⭐26 |
+### 📰 行业动态
+
+- 票星球上线预约抢票机制，提前锁定抢票资格
+- Apktool 2.10 发布，支持 Android 15 APK 反编译
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+### 💡 今日 Tips
+
+> 抓包时记得先把证书装到系统区，用户区证书大麦不认
 
 ## 2026-12-28
 
