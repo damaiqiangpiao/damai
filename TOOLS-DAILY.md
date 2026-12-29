@@ -11,15 +11,16 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [quydang04/SCR01-Modules](https://github.com/quydang04/SCR01-Modules) | Systemless KernelSU-Next modules for Samsung Galaxy 5G Mobile Wi-Fi SCR01 (SM-H412J, SCR01KDU1AVK2) | ⭐2 |
+| [imkamaran/AppGuard](https://github.com/imkamaran/AppGuard) | Per-app privacy controls for rooted Android (LSPosed/Xposed module): hide or fake location, Wi-Fi, S | ⭐16 |
+| [18150452555q/mali-g610-panvk](https://github.com/18150452555q/mali-g610-panvk) | Make Mesa PanVK actually work on Mali-G610 (MT6895 / kbase UAPI 1.5) via a KernelSU module, plus a f | ⭐1 |
 ### 📰 行业动态
 
-- LSPosed 1.10 发布，Android 15 兼容性大幅改善
 - 大麦8月起全面升级风控系统，新增设备指纹+行为轨迹双重验证
-- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
+- Playwright 正在替代 Selenium 成为爬虫/自动化主流框架
 ### 💡 今日 Tips
 
-> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
+> 猫眼的回流票通常在开票后5-15分钟出现，别放弃太早
 
 ## 2026-12-28
 
