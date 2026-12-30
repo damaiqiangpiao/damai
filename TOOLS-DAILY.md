@@ -11,17 +11,15 @@
 
 | 项目 | 说明 | Stars |
 |------|------|-------|
-| [VD171/VD-Modules](https://github.com/VD171/VD-Modules) | The home and catalog of VD171's Android ecosystem: root modules (MMRL), apps, device firmware and to | ⭐16 |
-| [midori01/MuseMod](https://github.com/midori01/MuseMod) | LSPosed module with tweaks for Muse: transparent widget avatars and a chat usage indicator | ⭐2 |
-| [besire/Concord-for-Root](https://github.com/besire/Concord-for-Root) | Pure-Rust Android KernelSU dual-stack transparent proxy module with standalone Concord core, offline | ⭐2 |
+| [Ishanoshada/Frida-Toolkit](https://github.com/Ishanoshada/Frida-Toolkit) | 729 Frida scripts + native anti-tamper bypasses for Android, iOS, macOS & Windows security research. | ⭐31 |
 ### 📰 行业动态
 
+- 猫眼部分热门场次启用人脸识别+动态二维码防黄牛方案
+- MT管理器 3.0 支持 Android 15，新增DEX对比功能
 - LSPosed 1.10 发布，Android 15 兼容性大幅改善
-- 某抢票群控方案被大麦风控识别，群友反馈批量封号
-- IDA Pro 9.0 新增 AI 辅助反编译功能
 ### 💡 今日 Tips
 
-> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
+> 纷玩岛的余票监控比大麦更灵敏，多平台同时挂
 
 ## 2026-12-29
 
