@@ -7,14 +7,21 @@
 
 ## 2026-12-30
 
+### 🆕 GitHub 新项目
+
+| 项目 | 说明 | Stars |
+|------|------|-------|
+| [VD171/VD-Modules](https://github.com/VD171/VD-Modules) | The home and catalog of VD171's Android ecosystem: root modules (MMRL), apps, device firmware and to | ⭐16 |
+| [midori01/MuseMod](https://github.com/midori01/MuseMod) | LSPosed module with tweaks for Muse: transparent widget avatars and a chat usage indicator | ⭐2 |
+| [besire/Concord-for-Root](https://github.com/besire/Concord-for-Root) | Pure-Rust Android KernelSU dual-stack transparent proxy module with standalone Concord core, offline | ⭐2 |
 ### 📰 行业动态
 
-- GitHub Copilot 新增 Java/Kotlin 逆向辅助提示
-- MT管理器 3.0 支持 Android 15，新增DEX对比功能
 - LSPosed 1.10 发布，Android 15 兼容性大幅改善
+- 某抢票群控方案被大麦风控识别，群友反馈批量封号
+- IDA Pro 9.0 新增 AI 辅助反编译功能
 ### 💡 今日 Tips
 
-> Root隐藏三件套：Magisk + Shamiko + HMA，缺一不可
+> 抢票时关掉 VPN/代理，大麦会检测代理IP并降权
 
 ## 2026-12-29
 
